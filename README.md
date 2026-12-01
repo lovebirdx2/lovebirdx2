@@ -3,7 +3,7 @@
 
 # HELLOOO!!11!!
 
-<img width="736" height="511" alt="image" src="[https://github.com/user-attachments/assets/026091f6-83b9-47dc-bb05-4aa0a9725240](https://i.pinimg.com/originals/0c/bd/2b/0cbd2b6b9b4ff88a02e8617d235d100d.gif)" />
+<img width="736" height="511" alt="image" src="[https://github.com/user-attachments/assets/026091f6-83b9-47dc-bb05-4aa0a9725240]" />
 
 yo guys hows it goinggg
 
